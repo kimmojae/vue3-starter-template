@@ -7,12 +7,12 @@
 
   a,
   .green {
-    @apply no-underline text-green transition-all duration-400 px-1 py-0.5;
+    @apply no-underline text-accent transition-all duration-400 px-1 py-0.5;
   }
 
   @media (hover: hover) {
     a:hover {
-      @apply bg-green-hover;
+      @apply bg-accent-hover;
     }
   }
 
