@@ -1,0 +1,28 @@
+@import './base.css';
+
+@layer base {
+  #app {
+    @apply max-w-7xl mx-auto p-8 font-normal;
+  }
+
+  a,
+  .green {
+    @apply no-underline text-green transition-all duration-400 px-1 py-0.5;
+  }
+
+  @media (hover: hover) {
+    a:hover {
+      @apply bg-green-hover;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    body {
+      @apply flex items-center;
+    }
+
+    #app {
+      @apply grid grid-cols-2 px-8;
+    }
+  }
+}
