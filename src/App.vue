@@ -1,13 +1,13 @@
 <script setup lang="ts">
+import { VueQueryDevtools } from '@tanstack/vue-query-devtools'
 import { useDark } from '@vueuse/core'
-// Initialize dark mode with VueUse
-// This will automatically:
-// - Detect system preference
-// - Add/remove 'dark' class on <html>
-// - Save user preference to localStorage
+
 useDark()
+
+const isDev = import.meta.env.DEV
 </script>
 
 <template>
   <RouterView />
+  <VueQueryDevtools v-if="isDev" />
 </template>
