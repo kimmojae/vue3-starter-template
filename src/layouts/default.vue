@@ -1,9 +1,8 @@
 <template>
-  <div class="flex flex-col items-center justify-center text-center h-screen">
+  <main>
+    <div class="p-4 mb-4 absolute top-2 left-2">
+      <p class="font-bold">Default Layout</p>
+    </div>
     <RouterView />
-  </div>
+  </main>
 </template>
-
-<script setup lang="ts"></script>
-
-<style scoped></style>

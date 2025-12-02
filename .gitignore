@@ -14,13 +14,17 @@ dist-ssr
 coverage
 *.local
 
-/cypress/videos/
-/cypress/screenshots/
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.staging
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
-!.vscode/settings.json
 .idea
 *.suo
 *.ntvs*
@@ -30,9 +34,21 @@ coverage
 
 *.tsbuildinfo
 
-# auto generate files
-components.d.ts
-auto-imports.d.ts
-typed-router.d.ts
+.eslintcache
+
+# Auto-generated type definitions
+src/types/auto-imports.d.ts
+src/types/components.d.ts
+src/types/typed-router.d.ts
 .eslintrc-auto-import.json
 
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+
+# Vitest
+__screenshots__/
+
+# Claude Code
+.claude/
+CLAUDE.md
