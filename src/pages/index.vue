@@ -3,12 +3,10 @@ meta:
   title: Home
 </route>
 
-<script setup lang="ts">
-// TheWelcome component is auto-imported
-</script>
+<script setup lang="ts"></script>
 
 <template>
-  <main>
+  <div>
     <TheWelcome />
-  </main>
+  </div>
 </template>

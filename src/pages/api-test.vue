@@ -1,6 +1,7 @@
 <route lang="yaml">
 meta:
   title: API Test
+  layout: second
 </route>
 
 <script setup lang="ts">
@@ -98,11 +99,11 @@ const test404Error = async () => {
 </script>
 
 <template>
-  <div class="min-h-screen bg-background p-8">
+  <div class="p-8">
     <div class="mx-auto max-w-4xl space-y-8">
       <!-- Header -->
       <div class="text-center">
-        <h1 class="text-4xl font-bold text-foreground">API TEST</h1>
+        <h1 class="text-4xl font-bold text-foreground">API Test</h1>
         <p class="mt-2 text-muted-foreground">TanStack Query + MSW</p>
       </div>
 
@@ -239,9 +240,9 @@ const test404Error = async () => {
         <!-- 선택된 사용자 상세 -->
         <div v-if="selectedUser" class="mt-6 rounded-md bg-muted p-4">
           <h3 class="mb-2 text-lg font-medium">선택된 사용자 상세</h3>
-          <pre class="mt-2 overflow-x-auto rounded-md bg-background p-4 text-sm">{{
-            selectedUser
-          }}</pre>
+          <pre class="mt-2 overflow-x-auto rounded-md bg-background p-4 text-sm"
+            >{{ selectedUser }}
+          </pre>
         </div>
       </section>
 
